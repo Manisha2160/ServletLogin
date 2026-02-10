@@ -40,7 +40,6 @@ public class LoginServlet extends HttpServlet {
             out.println("<p>" + passwordError + "</p>");
             return;
         }
-
         // UC2: Check predefined user login
         if (username.equals(PREDEFINED_USERNAME) && password.equals(PREDEFINED_PASSWORD)) {
             out.println("<p style='color:green;'>Login Successful </p>");
